@@ -3,7 +3,7 @@
 
   // o logotipo do topo só entra quando o do palco sai da tela
   new IntersectionObserver(([e]) => $('.topo').classList.toggle('preso', !e.isIntersecting), { rootMargin: '-76px 0px 0px' })
-    .observe($('.palco-bloco'));
+    .observe($('.placa'));
   const rolou = () => $('.topo').classList.toggle('rolou', scrollY > 8);
   addEventListener('scroll', rolou, { passive: true }); rolou();
 
